@@ -1,0 +1,72 @@
+* { box-sizing: border-box }
+body { background: #354662; color: #fff; font: 12px Verdana, sans-serif; margin: 0 auto; max-width: 960px }
+a { color: #e3cc7e; text-decoration: none }
+a:hover { text-decoration: underline }
+h1, h2, p, ul, dl, dd { margin: 0; padding: 0 }
+ul { list-style: none }
+.is-loading main { visibility: hidden }
+.banner { background: url(img/banner_right.jpg) repeat-x; margin-bottom: 8px; overflow: hidden }
+.banner img { display: block }
+.columns { align-items: start; display: grid; gap: 12px; grid-template-columns: 170px minmax(0, 1fr); padding: 0 4px }
+.tabs { background: #43587a; border: 1px solid #232e41; display: flex; font-size: 14px; font-weight: bold; margin-bottom: 12px }
+.tabs li { flex: 1 }
+.tabs li + li { border-left: 1px solid #232e41 }
+.tabs a { display: block; padding: 5px 8px; text-align: center }
+.box { background: #526d98; border: 1px solid #232e41; margin-bottom: 12px }
+.box > h2 { background: #43587a; border-bottom: 1px solid #232e41; font-size: 12px; padding: 3px 6px }
+nav { font-size: 10px }
+nav .box > h2 { display: flex; font-size: 10px; justify-content: space-between }
+nav ul { padding: 3px 6px }
+nav li { display: flex; justify-content: space-between; line-height: 1.4; overflow-wrap: anywhere }
+nav li > :first-child::before { color: #fff; content: "- " }
+.count { white-space: nowrap }
+main > h1 { font-size: 16px; margin-bottom: 8px; overflow-wrap: anywhere }
+.about p { line-height: 1.5; padding: 4px 6px }
+.rankings { display: grid; gap: 12px; grid-template-columns: 1fr 1fr }
+.ranking, .groups { padding: 4px 6px }
+.ranking li, .groups li { display: flex; gap: 8px; justify-content: space-between; line-height: 1.7 }
+.groups { column-gap: 24px; columns: 3 }
+.search p { display: flex; gap: 6px; padding: 6px }
+input[type="search"], button { background: #43587a; border: 1px solid #232e41; color: #fefefe; font: bold 12px Verdana, sans-serif; padding: 4px 6px }
+input[type="search"] { flex: 1; min-width: 0 }
+input::placeholder { color: #a9b9d3; font-weight: normal }
+button { color: #e3cc7e; cursor: pointer }
+table { border-collapse: collapse; font-size: 11px; width: 100% }
+th { background: #526d98; font-weight: normal; padding: 4px; text-align: left; white-space: nowrap }
+td { overflow-wrap: anywhere; padding: 3px 4px }
+tbody tr { background: #5874a1 }
+tbody tr:nth-child(even) { background: #4a6584 }
+tbody tr:hover { background: #6983ae }
+td a { color: #fff }
+.added, .game, .type { white-space: nowrap }
+.game, .type, td.comments, th.comments, .downloads { text-align: center }
+.flag { height: 12px; margin-right: 5px; object-fit: contain; vertical-align: -2px; width: 16px }
+.flag.after { margin: 0 0 0 5px }
+.pages { margin-bottom: 12px; text-align: center }
+.pages > * { margin: 0 8px }
+.demo h1 { font-size: 18px; overflow-wrap: anywhere; padding: 16px 8px }
+.demo h1 a { color: #fff }
+.demo h1 .flag { height: 15px; vertical-align: -1px; width: 20px }
+.demo dl { font-size: 13px; line-height: 1.6; padding: 0 8px }
+.demo dt, .demo dd { display: inline }
+.demo dt { font-weight: bold }
+.description { font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; padding: 16px 8px 0 }
+.download { font-size: 14px; font-weight: bold; padding: 20px; text-align: center }
+.files { display: block; margin-inline: auto; text-align: left; width: fit-content }
+.files a { display: block; line-height: 1.8 }
+.missing a { color: inherit; cursor: default; opacity: .45; text-decoration: none }
+.download small { display: block; font-size: 10px; font-weight: normal; margin-top: 4px }
+.comments > h2 { text-align: center }
+.comments > p { padding: 6px }
+article header { background: #43587a; border-block: 1px solid #232e41; padding: 3px 6px }
+article:first-of-type header { border-top: 0 }
+article p { background: #5874a1; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; padding: 4px 6px }
+footer { color: #8c9fbf; line-height: 1.6; padding: 16px; text-align: center }
+
+@media (max-width: 700px) {
+  .columns { grid-template-columns: minmax(0, 1fr) }
+  nav { order: 2 }
+  .rankings { gap: 0; grid-template-columns: 1fr }
+  .groups { columns: 1 }
+  .list { overflow-x: auto }
+}
